@@ -1,6 +1,6 @@
 如果不习惯github的层次结构，
 
-欢迎移步至https://flamindle.github.io/RUC_CourseMaterials，
+欢迎移步至https://flamindle.github.io/RUC_CourseMaterials
 
 该网站是基于当前项目的数据文档实现的Web版本，
 
