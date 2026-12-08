@@ -81,7 +81,7 @@ https://www.doubao.com/thread/xKLeJGZooqMvn4gqB
 
 （部分题型）
 
-## 二、经验篇
+## 二、经验篇（大小论文相关具体见 https://github.com/Flamindle/RUC_Papers ）
 
 ### 1. 小论文
 
@@ -102,13 +102,13 @@ https://xhslink.cn/o/88JVwO5nO19
 
 与此同时，
 
-我也建立了一个有关论文阅读和写作的仓库，
+我也建立了一个有关论文阅读和写作的仓库（见下）
 
-但是考虑到课题方向可能相“撞”，
+<del>但是考虑到课题方向可能相“撞”，
 
-目前设置为私有不可访问状态， 
+<del>目前设置为私有不可访问状态， 
 
-等我顺利拿到学位后会设置为公开状态：
+<del>等我顺利拿到学位后会设置为公开状态(现在部分开放)：
 
 https://github.com/Flamindle/RUC_Papers
 
