@@ -1,0 +1,1 @@
+{"name":"ruc-coursematerials-web","private":true,"version":"0.1.0","type":"module","scripts":{"dev":"vite","build":"tsc -b && vite build","preview":"vite preview"},"devDependencies":{"typescript":"^5.7.3","vite":"^6.0.7"}}
