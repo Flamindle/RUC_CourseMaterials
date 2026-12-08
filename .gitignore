@@ -1,0 +1,33 @@
+# macOS Finder metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node.js dependencies and generated output
+node_modules/
+A_Web-Code/node_modules/
+A_Web-Code/dist/
+A_Web-Code/.vite/
+A_Web-Code/coverage/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# npm and debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Local OS/editor caches
+Thumbs.db
+*.swp
+*.swo
+
+# Generated web file index
+A_Web-Code/public/catalog.json

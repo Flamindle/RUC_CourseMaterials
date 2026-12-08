@@ -1,0 +1,11 @@
+{
+  "name": "ruc-coursematerials-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:web": "npm ci --prefix A_Web-Code",
+    "dev": "npm --prefix A_Web-Code run dev",
+    "build": "npm --prefix A_Web-Code run build",
+    "preview": "npm --prefix A_Web-Code run preview"
+  }
+}

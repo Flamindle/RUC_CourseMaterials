@@ -1,1 +1,65 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="description" content="中国人民大学课程资料目录与学习资源导航"/><title>人大课程资料 · 学习导航</title><link rel="stylesheet" href="./src/style.css"/></head><body><main class="shell"><header><a class="brand" href="#">RUC <small>COURSE NOTES</small></a><a href="https://github.com/Flamindle/RUC_CourseMaterials">GitHub 仓库 ↗</a></header><section class="hero"><p class="eyebrow">PERSONAL STUDY ARCHIVE · RENMIN UNIVERSITY OF CHINA</p><h1>把学习资料，<br/><em>整理成一张清晰的地图。</em></h1><p class="intro">课程目录、备考笔记与公开学习资源的导航入口。资料保留在仓库根目录，网页代码独立维护。</p><a class="button" href="https://github.com/Flamindle/RUC_CourseMaterials">浏览仓库　↗</a><span class="seal">EST.<br/>2023</span></section><section class="section"><p class="eyebrow">EXPLORE THE ARCHIVE</p><h2>学习路径</h2><div class="cards"><a class="card" href="https://github.com/Flamindle/RUC_CourseMaterials/tree/main/01%20学校安排"><b>01</b><h3>学校安排</h3><p>招生信息、考试安排与阶段性事项。</p><small>打开资料目录　↗</small></a><a class="card" href="https://github.com/Flamindle/RUC_CourseMaterials/tree/main/02%20专业科目"><b>02</b><h3>专业科目</h3><p>按学科与课程整理的课件、笔记和复习材料。</p><small>打开资料目录　↗</small></a><a class="card" href="https://github.com/Flamindle/RUC_CourseMaterials/tree/main/03%20计算机国考"><b>03</b><h3>计算机国考</h3><p>计算机相关国家考试的学习资源导航。</p><small>打开资料目录　↗</small></a></div></section><aside><b>ⓘ　关于资料使用</b><p>资料由个人学习整理而来，版权归原作者及出版方所有。请尊重来源与授权；如权利人提出要求，将及时处理。网页仅提供仓库导航，不代表学校官方立场。</p></aside><footer>RUC COURSE MATERIALS <span>整理 · 分享 · 持续更新</span></footer></main><script type="module" src="./src/main.ts"></script></body></html>
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="中国人民大学课程资料目录与学习资源下载" />
+    <meta name="theme-color" content="#f6f3ec" />
+    <title>人大课程资料 · 学习资源</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="#top">RUC <span>COURSE NOTES</span></a>
+        <a class="repo-link" href="https://github.com/Flamindle/RUC_CourseMaterials">项目仓库 ↗</a>
+      </header>
+
+      <section class="hero" id="top">
+        <p class="eyebrow">PERSONAL STUDY ARCHIVE · RENMIN UNIVERSITY OF CHINA</p>
+        <h1>需要的学习资料，<br /><em>点开即可下载。</em></h1>
+        <p class="intro">按课程与考试分类浏览。网页提供资源说明和下载入口，文件由 GitHub Releases 分批维护。</p>
+        <a class="button" href="#resources">查找资源 <span>↓</span></a>
+        <div class="seal">EST.<br />2023</div>
+      </section>
+
+      <section class="section" id="resources" aria-labelledby="resources-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">BROWSE THE ARCHIVE</p>
+            <h2 id="resources-title">课程资料</h2>
+          </div>
+          <span class="count" id="resource-count">正在加载</span>
+        </div>
+
+        <div class="catalog-tools">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="resource-search" type="search" placeholder="搜索课程、名称或关键词" autocomplete="off" />
+          </label>
+          <nav class="filters" id="category-filters" aria-label="资源分类"></nav>
+        </div>
+
+        <nav class="breadcrumbs" id="breadcrumbs" aria-label="当前目录"></nav>
+        <div class="file-tree" id="file-tree" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-symbol">＋</span>
+          <h3>当前分类暂无已跟踪文件</h3>
+          <p>此分类下暂时没有可展示的仓库文件。</p>
+        </div>
+      </section>
+
+      <aside class="note">
+        <span class="note-mark" aria-hidden="true">i</span>
+        <div>
+          <strong>关于资料使用</strong>
+          <p>资料由个人学习整理而来，版权归原作者及出版方所有。请尊重来源与授权；网页仅列出经过审核、可公开分享的资源，不代表学校官方立场。</p>
+        </div>
+        <a href="https://github.com/Flamindle/RUC_CourseMaterials#%E4%B8%80%E3%80%81%E8%B5%84%E6%96%99%E7%AF%87">完整说明 ↗</a>
+      </aside>
+
+      <footer><span>RUC COURSE MATERIALS</span><span>整理 · 分享 · 持续更新</span></footer>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

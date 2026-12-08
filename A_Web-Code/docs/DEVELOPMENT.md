@@ -3,8 +3,8 @@
 环境：Node.js 20+、npm。
 
 - `npm ci` 安装依赖
-- `npm run dev` 本地预览
-- `npm run build` 构建到 `dist/`
+- `npm run dev` 本地预览（自动生成本机 Git 跟踪文件索引）
+- `npm run build` 生成文件索引并构建到 `dist/`
 - `npm run preview` 预览构建结果
 
 页面源码在 `src/`。提交前检查构建、中文与移动端显示、链接及公开内容授权。公开目录条目应有名称、分类、说明和来源；不录入本机路径、凭据、个人身份信息或未经审核的网盘口令。
