@@ -21,16 +21,18 @@ interface FileCatalog {
 
 type CategoryFilter = '全部' | string;
 
-const filterRoot = document.querySelector<HTMLElement>('#category-filters');
-const treeRoot = document.querySelector<HTMLElement>('#file-tree');
-const emptyState = document.querySelector<HTMLElement>('#empty-state');
-const countRoot = document.querySelector<HTMLElement>('#resource-count');
-const searchInput = document.querySelector<HTMLInputElement>('#resource-search');
-const breadcrumbRoot = document.querySelector<HTMLElement>('#breadcrumbs');
-
-if (!filterRoot || !treeRoot || !emptyState || !countRoot || !searchInput || !breadcrumbRoot) {
-  throw new Error('File browser elements are missing from the page.');
+function requireElement<T extends HTMLElement>(selector: string): T {
+  const element = document.querySelector<T>(selector);
+  if (!element) throw new Error(`Required page element not found: ${selector}`);
+  return element;
 }
+
+const filterRoot = requireElement<HTMLElement>('#category-filters');
+const treeRoot = requireElement<HTMLElement>('#file-tree');
+const emptyState = requireElement<HTMLElement>('#empty-state');
+const countRoot = requireElement<HTMLElement>('#resource-count');
+const searchInput = requireElement<HTMLInputElement>('#resource-search');
+const breadcrumbRoot = requireElement<HTMLElement>('#breadcrumbs');
 
 let catalog: FileCatalog | null = null;
 let selectedCategory: CategoryFilter = '全部';
